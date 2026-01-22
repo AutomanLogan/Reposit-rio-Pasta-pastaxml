@@ -1,0 +1,5 @@
+Este código abre arquivo mxl, renderiza a partitura criada no musescore,
+
+gera cursor, com botão de avanço sobre as notas ou acordes, e gera 
+relatório das notas abrangidas pelo cursor.  Não vou mais mexer nele, vou 
+criar uma cópia e implementar agora comparação com entrada MIDI.

@@ -1,0 +1,16 @@
+# Ignorar dependências do Node.js
+node_modules/
+
+# Ignorar arquivos de build
+dist/
+
+# Ignorar arquivos temporários
+*.tmp
+*.log
+
+# Ignorar configurações locais do ambiente
+.env
+
+# Ignorar arquivos do sistema
+.DS_Store
+Thumbs.db

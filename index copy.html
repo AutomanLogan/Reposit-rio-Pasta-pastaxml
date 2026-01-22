@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualizador de Partituras Interativo</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <h1>Visualizador de Partituras Interativo</h1>
+        <p>Selecione um arquivo .mxl para visualizar a partitura.</p>
+    </header>
+
+    <main>
+        <div class="input-section">
+            <label for="mxlFileInput" class="custom-file-upload">
+                Selecionar Arquivo .mxl
+            </label>
+            <input type="file" id="mxlFileInput" accept=".mxl">
+            <span id="fileName">Nenhum arquivo selecionado</span>
+        </div>
+
+        <div id="midiStatus" class="message">
+            Aguardando conexão MIDI...
+        </div>
+
+        <div id="loadingMessage" class="message hidden">
+            <div class="spinner"></div>
+            Carregando partitura...
+        </div>
+
+        <div id="errorMessage" class="message error hidden"></div>
+
+        <div id="osmdContainer" class="score-display-area">
+            </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Visualizador MusicXML. Feito com OpenSheetMusicDisplay e JSZip.</p>
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
